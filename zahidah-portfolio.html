@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zahida Kosar | Frontend Developer</title>
+  <meta name="description" content="Portfolio of Zahida Kosar, a frontend developer who builds responsive websites with HTML, CSS and JavaScript.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="stylepp.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">ZK</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+
+        <div class="hero-content">
+          <h1>Zahida Kosar</h1>
+          <p class="hero-role">Frontend Developer</p>
+          <p class="hero-text">I build clean, fast and responsive websites with HTML, CSS and JavaScript. From layouts and navigation to interactive features, I make sure every page works smoothly and looks great on mobile, tablet and desktop.</p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-outline">Explore Work</a>
+            <a href="#contact" class="btn btn-dark">Hire Me</a>
+          </div>
+        </div>
+
+        <!-- ZK logo -->
+        <div class="hero-logo-wrap">
+          <div class="hero-logo"><span>ZK</span></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="card project">
+          <img src="winter-dress-screenshot.png" alt="" class="project-img">
+            <h3>Winter Fashion Website</h3>
+            <p>A responsive multi-page fashion website with product search, category filter, product details and a working cart.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>Flexbox</li>
+            </ul>
+            <div class="card-buttons">
+              <a href=" https://zahida-webdeveloper.github.io/winter-fashion-website/" class="btn btn-gradient" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project">
+           <img src="furniture-image-page.png" alt="" class="project-img">
+            <h3>Furniture Store Website</h3>
+            <p>A responsive furniture store landing page with a hero section and product highlights.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS Grid</li><li>JavaScript</li>
+            </ul>
+            <div class="card-buttons">
+              <a href=" https://zahida-webdeveloper.github.io/Furniture-landing-page/" class="btn btn-gradient" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project">
+           <img src="coffee.png" alt="" class="project-img">
+            <h3>Coffee Shop Landing Page</h3>
+            <p>A warm, image-focused landing page for a coffee shop with a clear call to action.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+            </ul>
+            <div class="card-buttons">
+              <a href=" https://zahida-webdeveloper.github.io/Coffee-landing-page/" class="btn btn-gradient" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card project">
+           <img src="kronix-screenshot.png" alt="" class="project-img">
+            <h3>Design Agency Website</h3>
+            <p>A dark-themed landing page for a design agency with services and pricing sections.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+            </ul>
+            <div class="card-buttons">
+              <a href=" https://zahida-webdeveloper.github.io/agency-website/" class="btn btn-gradient" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT (left: text, right: picture) ========== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="card about-card">
+
+          <div class="about-text">
+          <p>Hi, I'm <strong>Zahida Kosar</strong>, a frontend developer. I build clean, responsive websites with HTML, CSS and JavaScript.</p>
+          <p>My websites work smoothly on mobile, tablet and desktop, with easy navigation and simple, readable code.</p>
+          <p>I enjoy turning ideas into pages that look good and feel easy to use.</p>
+            <a href="#contact" class="btn btn-gradient">Let's Work Together</a>
+          </div>
+
+          <div class="about-img-wrap">
+            <img src="portfolio-img.png" alt="3D illustration of a smiling woman wearing a black hijab" class="about-img" width="700" height="700" loading="lazy">
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="card skills-card">
+          <ul class="skills-list">
+            <li><span class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" width="22" height="22"></span>HTML5</li>
+            <li><span class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" width="22" height="22"></span>CSS3</li>
+            <li><span class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="22" height="22"></span>JavaScript</li>
+            <li><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="14" height="10" rx="1.5"/><path d="M6 18h6M9 14v4"/><rect x="17" y="9" width="5" height="9" rx="1"/></svg></span>Responsive Design</li>
+            <li><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg></span>Flexbox &amp; Grid</li>
+            <li><span class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" width="22" height="22"></span>Git &amp; GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="card contact-card">
+          <h2 class="section-title">Have a project in mind or just want to connect?</h2>
+          <p class="contact-text">Reach out on any of these and I'll get back to you.</p>
+
+          <div class="contact-links">
+            <a class="contact-link" href="https://github.com/" target="_blank" rel="noopener">GitHub &#8599;</a>
+            <a class="contact-link" href="https://wa.me/+923365260722" target="_blank" rel="noopener">WhatsApp &#8599;</a>
+            <a class="contact-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=zahidakosar105@gmail.com" target="_blank">Email Me &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo">ZK</span>
+      <p>Designed &amp; Built by Zahida Kosar &copy; <span id="year">2026</span></p>
+    </div>
+  </footer>
+
+  <script src="script2.js"></script>
+</body>
+</html>
